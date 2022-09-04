@@ -1,1 +1,1 @@
-Want to make a change? Open an [issue](https://github.com/willtheorangeguy/LEGO-Block-Creator/issues)!
+Want to make a change? Open an [issue](https://github.com/Dog-Face-Development/LEGO-Block-Creator/issues)!
